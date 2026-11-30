@@ -431,7 +431,116 @@ a termálvizet 35 °C-ig visszahűtve jelentős többlet energiát tudunk biztos
     \label{fig:hibrid}
 \end{figure}
 
-\newpage \section{Gazdasági Értékelés és Környezeti Hatáselemzés}
+\newpage 
+
+\section{Gazdasági Értékelés és Környezeti Hatáselemzés}
+
+A geotermikus erőmű pénzügyi megvalósíthatóságát a dinamikus éves szimulációból
+származó órás villamos- és hőtermelési adatsorok alapján értékeltük.
+A vizsgálat során három forgatókönyvet hasonlítottunk össze: a tisztán
+villamosenergia-termelő ORC-üzemet, a $100\%$-os hőértékesítéssel számoló
+ideális hibrid esetet, valamint egy konzervatívabb hibrid változatot.
+
+\subsection{Módszertan és alapfeltevések}
+
+A pénzügyi értékelést $n = 25\,\text{év}$ élettartam és $r = 8\%$ ($0{,}08$)
+elvárt hozam (WACC) feltételezésével végeztük el. Az egyszeri beruházási
+költséget ($C_0$, CAPEX) a tisztán villamos ORC-rendszerre (14 kútpár és a
+felszíni erőművi technológia) $31{,}0\,\text{milliárd Ft}$-ra becsültük.
+A hibrid változat esetében ez a másodlagos hőcserélő és a BYD gyárig tartó
+távhővezeték kiépítésével $32{,}2\,\text{milliárd Ft}$-ra, míg a piaci
+fúrási költségnövekedést figyelembe vevő konzervatív forgatókönyvben
+$40{,}0\,\text{milliárd Ft}$-ra növekszik. Az éves üzemeltetési költséget
+(OPEX) minden esetben a beruházási költség $5\%$-ában rögzítettük, a
+bevételeket pedig $45\,000\,\text{Ft/MWh}$ villamosenergia- és
+$15\,000\,\text{Ft/MWh}$ hőenergia-árral számítottuk.
+
+Állandó $A$ éves nettó pénzáram (éves árbevétel csökkentve az éves
+üzemeltetési költséggel) mellett a beruházás jelenértéke ($\mathrm{PV}$) és
+nettó jelenértéke ($\mathrm{NPV}$):
+\begin{equation}
+    \mathrm{PV} = A \cdot \frac{1 - (1+r)^{-n}}{r},
+    \qquad
+    \mathrm{NPV} = \mathrm{PV} - C_0.
+\end{equation}
+A jövedelmezőségi indexet ($\mathrm{PI}$) a jelenérték és a beruházási költség
+hányadosaként határoztuk meg, míg a dinamikus megtérülési időt
+($t_{\text{meg}}$) az $\mathrm{NPV} = 0$ határállapotból fejeztük ki:
+\begin{equation}
+    \mathrm{PI} = \frac{\mathrm{PV}}{C_0},
+    \qquad
+    t_{\text{meg}} = -\frac{\ln\left(1 - \dfrac{C_0 \, r}{A}\right)}{\ln(1+r)},
+\end{equation}
+ahol megtérülés csak $A > C_0 \, r$ esetén létezik (ellenkező esetben a
+beruházás a diszkontráta mellett nem térül meg).
+
+\subsection{Pénzügyi eredmények és érzékenységvizsgálat}
+
+A három forgatókönyvre számított gazdaságossági mutatókat a
+\ref{tab:gazdasagi_eredmenyek}. táblázat foglalja össze.
+
+\begin{table}[htbp]
+    \centering
+    \caption{A tisztán villamos és a hibrid geotermikus erőmű gazdaságossági mutatóinak összehasonlítása ($n=25\,\text{év}$, $r=8\%$).}
+    \label{tab:gazdasagi_eredmenyek}
+    \renewcommand{\arraystretch}{1.25}
+    \resizebox{\textwidth}{!}{%
+    \begin{tabular}{lccc}
+        \toprule
+        \textbf{Mutató} &
+        \textbf{Tisztán villamos (ORC)} &
+        \textbf{Hibrid (Ideális max.)} &
+        \textbf{Hibrid (Reális)} \\
+        \midrule
+        Beruházási költség ($C_0$) & $31{,}0\,\text{milliárd Ft}$ & $32{,}2\,\text{milliárd Ft}$ & $40{,}0\,\text{milliárd Ft}$ \\
+        Éves nettó pénzáram ($A$) & $871\,\text{millió Ft}$ & $11{,}22\,\text{milliárd Ft}$ & $4{,}58\,\text{milliárd Ft}$ \\
+        Nettó jelenérték ($\mathrm{NPV}$) & $-21{,}7\,\text{milliárd Ft}$ & $87{,}6\,\text{milliárd Ft}$ & $8{,}95\,\text{milliárd Ft}$ \\
+        Jövedelmezőségi index ($\mathrm{PI}$) & $0{,}30$ & $3{,}72$ & $1{,}22$ \\
+        Dinamikus megtérülési idő ($t_{\text{meg}}$) & Nem térül meg & $3{,}39\,\text{év}$ & $15{,}55\,\text{év}$ \\
+        \bottomrule
+    \end{tabular}%
+    }
+\end{table}
+
+A szimuláció egyértelműen rámutatott, hogy a tisztán villamos üzem az alacsony
+ciklushatásfok miatt gazdaságilag nem életképes: az évi $871\,\text{millió Ft}$-os
+nettó pénzáram nem fedezi a tőkeköltségeket ($\mathrm{NPV} = -21{,}7\,\text{milliárd Ft}$,
+$\mathrm{PI} = 0{,}30$). Ezzel szemben a hibrid koncepció a maradékhő
+értékesítésével jelentősen javítja a jövedelmezőséget: az ideális esetben
+$87{,}6\,\text{milliárd Ft}$-os pozitív nettó jelenérték és $3{,}39\,\text{éves}$
+dinamikus megtérülési idő adódott.
+
+Fontos ugyanakkor megjegyezni, hogy a $3{,}39\,\text{éves}$ megtérülés a
+rendszer elméleti maximumát mutatja, amely $100\%$-os, egész éves és folyamatos
+hőátvételt feltételez. A valóságban a BYD gyár hőigénye évszakos és
+technológiai ingadozást mutat, így nem használható fel a teljes megtermelhető
+hőmennyiség. Amennyiben a hőértékesítés kihasználtsága a reálisabb $40\%$-os
+szintre áll be, és a kútfúrási költségek a jelenlegi piaci áraknak megfelelően
+magasabban ($40{,}0\,\text{milliárd Ft}$) alakulnak, a dinamikus megtérülési
+idő az energetikai nagyberuházásoknál reálisnak tekinthető $15{,}55\,\text{évre}$
+tolódik ki. A hibrid modell azonban ezen konzervatív feltételek mellett is
+pozitív nettó jelenértéket ($\mathrm{NPV} = 8{,}95\,\text{milliárd Ft}$,
+$\mathrm{PI} = 1{,}22$) biztosít, így megvalósítása pénzügyileg továbbra is
+indokolt.
+
+\subsection{Környezeti hatáselemzés}
+
+A hibrid működés környezetvédelmi szempontból is jelentős előnyt biztosít.
+A BYD gyár technológiai fűtési földgázigényének kiváltásával megtakarítható
+szén-dioxid-kibocsátást $e_{\text{gáz}} = 0{,}202\,\mathrm{t\,CO_2/MWh}$
+fajlagos kibocsátási tényezővel és $\eta_{\text{kazán}} = 90\%$ kazánhatásfokkal
+határoztuk meg:
+\begin{equation}
+    \Delta m_{\mathrm{CO_2}}
+    = Q_{\text{hő,haszn}} \cdot \frac{e_{\text{gáz}}}{\eta_{\text{kazán}}}.
+\end{equation}
+Ideális esetben ($100\%$-os hőátvétel mellett) évente $155\,809\,\text{tonna}$,
+míg a konzervatív, $40\%$-os forgatókönyv alapján évente $62\,324\,\text{tonna}$
+$\mathrm{CO_2}$-kibocsátás takarítható meg. A $25\,\text{éves}$ élettartamra
+vetítve ez reális üzemben is több mint $1{,}55\,\text{millió tonna}$
+elkerült üvegházhatásúgáz-kibocsátást jelent. Összességében mind gazdasági,
+mind környezeti szempontból egyértelműen a hibrid, kapcsolt energiatermelő
+változat megvalósítása javasolt.
 
 \nocite{*}
 
