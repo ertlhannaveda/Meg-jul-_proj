@@ -205,6 +205,142 @@ Geotermikus erőmű villamosenergia-termelésre\par}
 
 \newpage \section{Szeged Térségi Geotermikus Erőmű} 
 
+\subsection{Helyszín és koncepció}
+
+A referenciahelyszín Szeged térsége, ahol a BYD szegedi gyára nagy
+villamosenergia-fogyasztóként potenciális átvevő. A térség geotermikus
+adottságait a meglévő városi fűtőrendszerek igazolják: a szegedi kutak
+1700--2000 m mélységből, felső-pannóniai homokkő vízadóból termelnek,
+jellemzően $90\,^\circ\mathrm{C}$ körüli termálvizet.\footnote{Szeged,
+Tarján és Felsőváros hőkörzet geotermikus hőellátása, beruhazas.gov.hu
+projektleírások.} Ezek a kutak azonban hőellátásra létesültek, ezért
+az erőmű számára csak referenciaadatot szolgáltatnak. A modell új,
+többkutas termelő--visszasajtoló rendszert feltételez.
+
+Az OGRe országos geotermikus rendszer izotermatérképe szerint a vizsgált
+övezetben a $125\,^\circ\mathrm{C}$-os izoterma becsült mélysége
+$2250$--$2500\,\mathrm{m}$.\footnote{OGRe -- Országos Geotermikus
+Rendszer (SZTFH), map.hugeo.hu/ogre; réteg: A 125 °C izoterma becsült
+mélysége.} A \ref{tab:szeged_kutak}. táblázat két meglévő szegedi kút
+OGRe-adatlapjának fő adatait mutatja. A kifolyóvíz-hőmérséklet mindkét
+esetben alacsonyabb a talphőmérsékletnél, ezért a felszíni belépési
+hőmérsékletet nem azonosítjuk a mélységi hőmérséklettel.
+
+\begin{table}[htbp]
+    \centering
+    \caption{Meglévő szegedi városfűtési kutak referenciaadatai (OGRe).}
+    \label{tab:szeged_kutak}
+    \begin{tabular}{lcc}
+        \toprule
+        \textbf{Adat} & \textbf{B-415} & \textbf{B-748} \\
+        \midrule
+        Kútmélység & $1999{,}5\,\mathrm{m}$ & $1936{,}7\,\mathrm{m}$ \\
+        Talphőmérséklet & $117{,}0\,^\circ\mathrm{C}$ & $101{,}4\,^\circ\mathrm{C}$ \\
+        Kifolyóvíz-hőmérséklet & $93{,}3\,^\circ\mathrm{C}$ & $76{,}9\,^\circ\mathrm{C}$ \\
+        Vízadó & felső-pannóniai homok & felső-pannóniai homok \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\subsection{Forrásoldali peremfeltételek}
+
+A $2500\,\mathrm{m}$-es célmélységben $125\,^\circ\mathrm{C}$-os mélységi
+hőmérsékletet, hőveszteséget mérséklő kútkiképzés mellett
+$10\,\mathrm{K}$ lehűlést, vagyis $115\,^\circ\mathrm{C}$-os ORC-belépést
+feltételeztünk. A $10\,\mathrm{K}$ felvett modellparaméter, nem mért érték.
+A teljes kitermelt vízmennyiséget visszasajtoljuk.
+
+Az erőmű tervezett nettó villamos teljesítménye $10\,\mathrm{MW}$.
+A segédüzemi fogyasztásokkal csökkentett, előzetes nettó hatásfokot
+$9\,\%$-ban vettük fel. Ez a szivattyúzási igényt és a többi parazita
+fogyasztást együttesen közelítő tervezési feltevés, nem mérési eredmény.
+Ennek alapján egy $40\,\mathrm{kg/s}$ tömegáramú kút
+$8{,}36\,\mathrm{MW}$ primer hőteljesítményt és kb. $0{,}75\,\mathrm{MW}$
+nettó villamos teljesítményt szolgáltat.
+
+\begin{table}[htbp]
+    \centering
+    \caption{A geotermikus forrás alapesetének peremfeltételei.}
+    \label{tab:forras_adatok}
+    \begin{tabular}{lcl}
+        \toprule
+        \textbf{Paraméter} & \textbf{Érték} & \textbf{Jelleg} \\
+        \midrule
+        Célmélység & $2500\,\mathrm{m}$ & OGRe-alapú feltevés \\
+        Mélységi hőmérséklet & $125\,^\circ\mathrm{C}$ & OGRe-alapú feltevés \\
+        ORC-belépési hőmérséklet & $115\,^\circ\mathrm{C}$ & tervezési feltevés \\
+        Minimális kilépő hőmérséklet & $65\,^\circ\mathrm{C}$ & tervezési korlát \\
+        Technológiai visszatérési hőmérséklet & $35\,^\circ\mathrm{C}$ & tervezési feltevés \\
+        Tervezett nettó teljesítmény & $10\,\mathrm{MW}$ & csapatdöntés \\
+        Előzetes nettó hatásfok & $9\,\%$ & tervezési feltevés \\
+        Termelőkutak száma & $14$ & a célhoz szükséges \\
+        Tömegáram kutanként & $40\,\mathrm{kg/s}$ & kedvező feltevés \\
+        Teljes tömegáram & $560\,\mathrm{kg/s}$ & számított \\
+        Elvonható hő kutanként & $8{,}36\,\mathrm{MW}$ & számított \\
+        Elvonható hő összesen & $117{,}04\,\mathrm{MW}$ & számított \\
+        Maradékhő kapacitás összesen & $70{,}22\,\mathrm{MW}$ & számított \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+A $40\,\mathrm{kg/s}$ kutankénti tömegáram $980\,\mathrm{kg/m^3}$
+sűrűséggel kb. $147\,\mathrm{m^3/h}$. A dokumentált szegedi
+városfűtési kutak átlagos hozama $70$--$80\,\mathrm{m^3/h}$, a maximálisan
+közölt érték $120\,\mathrm{m^3/h}$, ezért az alapeset kedvező
+feltevés. Ezt nagyobb hozamú, mélyebb vízadó esetének tekintjük; a
+megvalósíthatóság igazolásához kútvizsgálat kellene. A helyi referenciaadatokhoz illeszkedő alsó határt a $25\,\mathrm{kg/s}$-os
+(kb. $92\,\mathrm{m^3/h}$), míg egy kiemelkedően kedvező vízadó felső
+becslését az $50\,\mathrm{kg/s}$-os (kb. $184\,\mathrm{m^3/h}$) tömegáram
+jelöli ki; a részletes termodinamikai és gazdasági vizsgálatokat a
+továbbiakban a $40\,\mathrm{kg/s}$-os alapesetre végeztük el.
+
+\subsection{Meteorológiai bemenet}
+
+Az éves szimuláció külső hőmérsékletét a PVGIS 5.3 TMY (tipikus
+meteorológiai év) szolgáltatásából vettük, a $2014$--$2023$ közötti
+kiválasztási időszakkal, a $46{,}25^\circ$\,É, $20{,}15^\circ$\,K
+koordinátára. A $8760$ órás idősor átlaghőmérséklete
+$13{,}5\,^\circ\mathrm{C}$, minimuma $-9{,}8\,^\circ\mathrm{C}$,
+maximuma $36{,}2\,^\circ\mathrm{C}$. Az idősor tipikus évet ír le, nem
+konkrét év időjárását. A számításhoz szintetikus, nem szökőévi UTC-időtengelyt
+használtunk, az eredeti forrásidőbélyegeket külön megőriztük. A léghűtéses
+kondenzátor üzemét ez a hőmérséklet határozza meg, ezért adja a nyári
+teljesítménycsökkenést és a téli csúcsot.
+
+\subsection{Igényoldal}
+
+A BYD tervezett éves villamosenergia-igényét $283{,}4\,\mathrm{GWh}$-nak
+vettük. Ez tervezett, nem mért fogyasztás, és a projekt bemeneti feltevése.
+Két referenciaprofilt képeztünk ugyanerre az éves energiára: egy állandó,
+kb. $32{,}4\,\mathrm{MW}$ átlagterhelésű profilt, valamint egy mindennapos
+nappali--éjszakai profilt. Utóbbiban $06$--$22$ óra között $1{,}00$,
+egyébként $0{,}80$ relatív súlyt alkalmaztunk, ami kb. $34{,}7\,\mathrm{MW}$
+nappali és $27{,}7\,\mathrm{MW}$ éjszakai terhelést jelent. A profilok nem
+mért gyári adatsorok, leállást és ünnepnapokat nem tartalmaznak.
+
+Az erőmű az alapesetben hálózatra termel, a BYD hosszú távú
+villamosenergia-átvevő lehet. Közvetlen villamos vezetéket nem
+feltételeztünk. Az ORC után rendelkezésre álló, $65$--$35\,^\circ\mathrm{C}$
+közötti hőmennyiséget a BYD technológiai fűtésére értékesíthető
+forgatókönyvként kezeltük. A BYD hőigényére nincs mért adat, ezért a
+hőértékesítés kihasználtságát külön forgatókönyvekben vizsgáltuk.
+
+\subsection{Korlátok}
+
+\begin{itemize}
+    \item A $14$ kút összesített hozama és a kutak egymásra hatása nem igazolt.
+    \item A $115\,^\circ\mathrm{C}$-os felszíni hőmérséklet és a
+          kutankénti tömegáram tervezési feltevés.
+    \item A $9\,\%$-os nettó hatásfok a segédüzemi fogyasztást bruttó
+          közelítéssel veszi figyelembe, a szivattyúk pontos
+          karakterisztikáját nem modellezi.
+    \item A visszasajtoló kutak száma és a szivattyúzási nyomásigény
+          nem meghatározott.
+    \item A fogyasztási profil nem mért BYD-adat.
+    \item A TMY tipikus évet ír le, szélsőséges időjárási állapotokat nem.
+\end{itemize}
+
+
 \newpage \section{ORC Termodinamikai Modell}
 
 A geotermikus hőforrás villamosenergia-termelési célú hasznosítását
