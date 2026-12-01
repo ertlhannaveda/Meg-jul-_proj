@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1796156881.9871 "c:/Users/Lelkes Barnabás/Desktop/Meg-jul-_proj/documentation.tex" "documentation.pdf" "documentation" 1796156885.96054 2
+["pdflatex"] 1796157640.0922 "c:/Users/Lelkes Barnabás/Desktop/Meg-jul-_proj/documentation.tex" "documentation.pdf" "documentation" 1796157644.19594 0
   "C:/Users/Lelkes" 1771235689 12686 155d9c3e6358058199d2acc0ef73912f ""
   "C:/Users/Lelkes Barnabás/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1795992485 80909 eab91d9745dd2edfd62a31d53cd5fe15 ""
   "C:/Users/Lelkes Barnabás/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ecbx1200.pk" 1795992496 31952 dc822603934f6690a31b4085578eac83 ""
@@ -119,9 +119,9 @@
   "R600a.png" 1795984896 172773 9c8c59c4c63f9826efa5147d320ab40d ""
   "bmelogo.png" 1795984896 15677 1eac4774bd9f0d9068debde6a19a7845 ""
   "c:/Users/Lelkes" 1771235689 12686 155d9c3e6358058199d2acc0ef73912f ""
-  "c:/Users/Lelkes Barnabás/Desktop/Meg-jul-_proj/documentation.tex" 1796156874 33328 bb75c130f80eca00ac6e29a31443a918 ""
-  "documentation.aux" 1796156885 5412 a2e8d56a4198818f1ecd21006c8235a1 "pdflatex"
-  "documentation.tex" 1796156874 33328 bb75c130f80eca00ac6e29a31443a918 ""
+  "c:/Users/Lelkes Barnabás/Desktop/Meg-jul-_proj/documentation.tex" 1796157639 33319 f283190ea32ed799838e871df04d6e26 ""
+  "documentation.aux" 1796157643 5412 a2e8d56a4198818f1ecd21006c8235a1 "pdflatex"
+  "documentation.tex" 1796157639 33319 f283190ea32ed799838e871df04d6e26 ""
   "hibrid.png" 1795984896 126914 6c76860b20fdadda1b6d78d2eb1724df ""
   (generated)
   "documentation.aux"

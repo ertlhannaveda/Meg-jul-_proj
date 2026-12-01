@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.11.29)  1 DEC 2026 21:28
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.11.29)  1 DEC 2026 21:40
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -300,7 +300,10 @@ Package: lipsum 2021-09-20 v2.7 150 paragraphs of Lorem Ipsum dummy text
 \g__lipsum_par_int=\count322
 \l__lipsum_a_int=\count323
 \l__lipsum_b_int=\count324
- (C:\Users\Lelkes BarnabÃ¡s\AppData\Local\Programs\MiKTeX\tex/latex/lipsum\lipsum.ltd.tex)) (documentation.aux)
+ (C:\Users\Lelkes BarnabÃ¡s\AppData\Local\Programs\MiKTeX\tex/latex/lipsum\lipsum.ltd.tex)) (documentation.aux
+Package babel Info: 'magyar' activates 'magyar' shorthands.
+(babel)             Reported on input line 5.
+)
 \openout1 = `documentation.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 63.
@@ -389,8 +392,6 @@ File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 LaTeX Info: Redefining \cal on input line 497.
 LaTeX Info: Redefining \mit on input line 498.
 )
-Package babel Info: 'magyar' activates 'magyar' shorthands.
-(babel)             Reported on input line 63.
 Package babel Info: Main language set to 'magyar'.
 <bmelogo.png, id=1, 705.63625pt x 188.705pt>
 File: bmelogo.png Graphic file (type png)
@@ -405,16 +406,10 @@ Overfull \hbox (8.62334pt too wide) in paragraph at lines 212--221
 \T1/cmr/m/n/12 A re-fe-ren-cia-hely-szín Sze-ged tér-sé-ge, ahol a BYD sze-ge-di gyá-ra nagy villamosenergia-fogyasztóként
  []
 
-
-LaTeX Warning: Reference `tab:szeged_kutak' on page 1 undefined on input line 226.
-
 [1] [2]
 Overfull \hbox (19.56207pt too wide) in paragraph at lines 348--354
 \T1/cmr/m/n/12 A geo-ter-mi-kus h®-for-rás villamosenergia-termelési cé-lú hasz-no-sí-tá-sát szer-ves Rankine-körfolyamattal
  []
-
-
-LaTeX Warning: Reference `tab:orc_adatok' on page 3 undefined on input line 368.
 
 [3] [4] [5]
 <R245fa.png, id=41, 787.0203pt x 534.798pt>
@@ -427,34 +422,16 @@ File: hibrid.png Graphic file (type png)
 <use hibrid.png>
 Package pdftex.def Info: hibrid.png  used on input line 569.
 (pdftex.def)             Requested size: 411.14528pt x 266.06444pt.
- [6 <./R245fa.png>] [7 <./hibrid.png>]
-
-LaTeX Warning: Reference `tab:gazdasagi_eredmenyek' on page 8 undefined on input line 619.
-
-[8]
-
-LaTeX Warning: Command \' invalid in math mode on input line 687.
-
-Missing character: There is no é in font cmr12!
-c:/Users/Lelkes BarnabÃ¡s/Desktop/Meg-jul-_proj/documentation.tex:689: Undefined control sequence.
-l.689 ...Ã¡lvÃ­z ($65 \rightarrow 35\,^\circ\mathr
-                                                  -m{C}$) ipari fÅ±tÃ©si cÃ©...
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-[9] [10]
+ [6 <./R245fa.png>] [7 <./hibrid.png>] [8] [9] [10]
 <R600a.png, id=65, 787.743pt x 534.798pt>
 File: R600a.png Graphic file (type png)
 <use R600a.png>
-Package pdftex.def Info: R600a.png  used on input line 724.
+Package pdftex.def Info: R600a.png  used on input line 722.
 (pdftex.def)             Requested size: 411.14528pt x 279.13292pt.
 <R1233zdE.png, id=66, 787.0203pt x 534.798pt>
 File: R1233zdE.png Graphic file (type png)
 <use R1233zdE.png>
-Package pdftex.def Info: R1233zdE.png  used on input line 731.
+Package pdftex.def Info: R1233zdE.png  used on input line 729.
 (pdftex.def)             Requested size: 411.14528pt x 279.3859pt.
  [11
 
@@ -463,13 +440,6 @@ Package pdftex.def Info: R1233zdE.png  used on input line 731.
 LaTeX2e <2026-11-01>
 L3 programming layer <2026-09-09>
  ***********
-
-
-LaTeX Warning: There were undefined references.
-
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
  ) 
 Here is how much of TeX's memory you used:
  9440 strings out of 467310
@@ -478,11 +448,11 @@ Here is how much of TeX's memory you used:
  38732 multiletter control sequences out of 15000+600000
  647168 words of font info for 83 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 73i,21n,79p,901b,382s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 73i,21n,79p,900b,382s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\Lelkes BarnabÃ¡s\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1200.pk> <C:\Users\Lelkes BarnabÃ¡s\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti1200.pk> <C:\Users\Lelkes BarnabÃ¡s\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1200.pk> <C:\Users\Lelkes BarnabÃ¡s\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1000.pk> <C:\Users\Lelkes BarnabÃ¡s\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\Lelkes BarnabÃ¡s\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0700.pk> <C:\Users\Lelkes BarnabÃ¡s\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0800.pk> <C:\Users\Lelkes BarnabÃ¡s\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\Lelkes BarnabÃ¡s\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\Lelkes BarnabÃ¡s\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\Lelkes BarnabÃ¡s\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx2074.pk> <C:\Users\Lelkes BarnabÃ¡s\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1728.pk> <C:\Users\Lelkes BarnabÃ¡s\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk><C:/Users/Lelkes BarnabÃ¡s/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/Lelkes BarnabÃ¡s/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/Lelkes BarnabÃ¡s/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/Lelkes BarnabÃ¡s/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmib10.pfb><C:/Users/Lelkes BarnabÃ¡s/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/Lelkes BarnabÃ¡s/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/Lelkes BarnabÃ¡s/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/Lelkes BarnabÃ¡s/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/Lelkes BarnabÃ¡s/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
-Output written on documentation.pdf (12 pages, 842453 bytes).
+Output written on documentation.pdf (12 pages, 841542 bytes).
 PDF statistics:
- 623 PDF objects out of 1000 (max. 8388607)
+ 621 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
  26 words of extra memory for PDF output out of 10000 (max. 10000000)
 
