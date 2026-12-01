@@ -132,11 +132,11 @@ Geotermikus erőmű villamosenergia-termelésre\par}
     \vspace{0.1cm}
 
     {\bfseries
-    név (neptun kód)\par}
+    Lelkes Barnabás (UA2HPS)\par}
      {\normalsize
     szak\par}
     {\normalsize
-    email}
+    barnabaslelkes@gmail.com}
     
 \end{minipage}
 \hfill
@@ -204,7 +204,8 @@ Geotermikus erőmű villamosenergia-termelésre\par}
 % REPORT STARTS HERE
 %=====================================================================%
 
-\newpage \section{Szeged Térségi Geotermikus Erőmű} 
+\newpage 
+\section{Szeged Térségi Geotermikus Erőmű} 
 
 \subsection{Helyszín és koncepció}
 
@@ -342,7 +343,7 @@ hőértékesítés kihasználtságát külön forgatókönyvekben vizsgáltuk.
 \end{itemize}
 
 
-\newpage \section{ORC Termodinamikai Modell}
+\section{ORC Termodinamikai Modell}
 
 A geotermikus hőforrás villamosenergia-termelési célú hasznosítását
 szerves Rankine-körfolyamattal (ORC) vizsgáltuk.
@@ -495,7 +496,9 @@ generátorveszteség és a segédüzemi fogyasztások elszámolásával
 határozza meg a nettó villamos teljesítményt. Az optimalizálás
 munkaközegenként az egész évre rögzített, legnagyobb éves
 villamosenergia-termelést biztosító elpárolgási nyomást keresi.
-\newpage \section{Éves Dinamikus Szimuláció és Optimalizálás}
+
+
+\section{Éves Dinamikus Szimuláció és Optimalizálás}
 Az ORC termodinamikai modellre építve elvégeztük a rendszer 8760 
 órás éves dinamikus szimulációját a három kiválasztott munkaközeg 
 (R245fa, R1233zd(E), R600a) elpárolgási nyomásának optimalizálására. 
@@ -568,7 +571,6 @@ a termálvizet 35 °C-ig visszahűtve jelentős többlet energiát tudunk biztos
     \label{fig:hibrid}
 \end{figure}
 
-\newpage 
 
 \section{Gazdasági Értékelés és Környezeti Hatáselemzés}
 
@@ -678,6 +680,38 @@ vetítve ez reális üzemben is több mint $1{,}55\,\text{millió tonna}$
 elkerült üvegházhatásúgáz-kibocsátást jelent. Összességében mind gazdasági,
 mind környezeti szempontból egyértelműen a hibrid, kapcsolt energiatermelő
 változat megvalósítása javasolt.
+
+\section{Összegzés}
+
+A projekt során Szeged térségébe, a BYD gyár energiaellátásának támogatására tervezett geotermikus ORC-erőmű ($2500\,\mathrm{m}$ célmélység, $115\,^\circ\mathrm{C}$-os belépő hőmérséklet, $14$ kútpár) műszaki, gazdasági és környezeti értékelését végeztük el.
+A $8760\,\text{órás}$ szimuláció alapján a három vizsgált munkaközeg (R245fa, R1233zd(E), R600a) évente $52{,}99$--$53{,}79\,\mathrm{GWh}$ nettó villamos energiát termel, jelentős téli csúccsal és nyári teljesítménycsökkenéssel; a legnagyobb villamos hozamot az R245fa ($53\,793\,\mathrm{MWh/év}$), a legkisebb nyomásigényt pedig az R1233zd(E) ($5{,}59\,\mathrm{bar}$) biztosította.
+
+A $25\,\text{éves}$ élettartamra és $8\%$-os diszkontrátára végzett pénzügyi elemzés igazolta, hogy a tisztán villamos üzem nem térül meg ($\mathrm{NPV} = -21{,}7\,\text{milliárd Ft}$, $\mathrm{PI} = 0{,}30$). Ezzel szemben az ORC után kilépő termálvíz ($65 \rightarrow 35\,^\circ\mathr-m{C}$) ipari fűtési célú hasznosításával megvalósított hibrid koncepció még a konzervatív ($40\%$-os hőkihasználtságú, $40{,}0\,\text{milliárd Ft}$-os) forgatókönyvben is gazdaságos ($\mathrm{NPV} = 8{,}95\,\text{milliárd Ft}$, $\mathrm{PI} = 1{,}22$, $t_{\text{meg}} = 15{,}55\,\text{év}$), miközben a földgáz kiváltásával évente $62\,324\,\text{tonna}$ $\mathrm{CO_2}$-kibocsátást takarít meg. Mindezek alapján megvalósításra egyértelműen a hibrid rendszer javasolt.
+
+\newpage
+
+\renewcommand{\refname}{Forrásjegyzék}
+\begin{thebibliography}{9}
+
+\bibitem{ogre}
+Szabályozott Tevékenységek Felügyeleti Hatósága (SZTFH): \textit{OGRe -- Országos Geotermikus Rendszer (A $125\,^\circ\mathrm{C}$ izoterma becsült mélysége; B-415 és B-748 szegedi termálkutak adatlapjai)}. Elérhető: \texttt{map.hugeo.hu/ogre}
+
+\bibitem{pvgis}
+European Commission, Joint Research Centre (JRC): \textit{PVGIS 5.3 -- Photovoltaic Geographical Information System, Typical Meteorological Year (TMY) adatbázis (2014--2023, PVGIS-SARAH3 / ERA5)}. Elérhető: \texttt{re.jrc.ec.europa.eu/api/v5\_3/}
+
+\bibitem{coolprop}
+Bell, I. H., Wronski, J., Quoilin, S., Lemort, V.: \textit{Pure and Pseudo-pure Fluid Thermophysical Property Evaluation and the Open-Source Thermophysical Property Library CoolProp}. Industrial \& Engineering Chemistry Research, 53(6), 2498--2508, 2014.
+
+\bibitem{quoilin2013}
+Quoilin, S., Van Den Broek, M., Declaye, S., Dewallef, P., Lemort, V.: \textit{Techno-economic survey of Organic Rankine Cycle (ORC) systems}. Renewable and Sustainable Energy Reviews, 22, 168--186, 2013.
+
+\bibitem{ipcc2006}
+Intergovernmental Panel on Climate Change (IPCC): \textit{2006 IPCC Guidelines for National Greenhouse Gas Inventories, Volume 2: Energy}. IGES, Hayama, Japan, 2006.
+
+\bibitem{mayer2026}
+Dr. Mayer Martin János: \textit{Megújuló energiaforrások technológiái -- Hallgatói projektfeladatok, gazdaságossági értékelés}. Egyetemi oktatási segédanyag, Budapesti Műszaki és Gazdaságtudományi Egyetem, Energetikai Gépek és Rendszerek Tanszék, 2026.
+
+\end{thebibliography}
 
 \nocite{*}
 
